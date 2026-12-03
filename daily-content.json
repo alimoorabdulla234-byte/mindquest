@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-01",
-  "name": "The Geography Compass",
-  "category": "GEOGRAPHY",
+  "date": "2026-12-03",
+  "name": "The Algebra Lock",
+  "category": "MATHS",
   "reward": 30,
-  "tip": "Use a compass rose to check directions before describing a route.",
+  "tip": "Collect like terms only when their variable parts match exactly.",
   "questions": [
     {
-      "q": "Which line divides Earth into the Northern and Southern Hemispheres?",
+      "q": "Simplify: 4x + 3x",
       "a": [
-        "Prime Meridian",
-        "Equator",
-        "Tropic of Cancer"
+        "7",
+        "7x",
+        "12x"
       ],
       "c": 1,
-      "why": "The Equator is at 0° latitude and divides the two hemispheres."
+      "why": "Add the coefficients: 4x + 3x = 7x."
     },
     {
-      "q": "What does a map scale help you calculate?",
+      "q": "Solve: x + 6 = 14",
       "a": [
-        "Real-world distance",
-        "Population",
-        "Temperature"
+        "6",
+        "8",
+        "20"
       ],
-      "c": 0,
-      "why": "A scale compares map distance with actual distance."
+      "c": 1,
+      "why": "Subtract 6 from both sides to get x = 8."
     },
     {
-      "q": "Which direction is opposite to south-east?",
+      "q": "Expand: 3(y + 2)",
       "a": [
-        "North-east",
-        "South-west",
-        "North-west"
+        "3y + 2",
+        "y + 6",
+        "3y + 6"
       ],
       "c": 2,
-      "why": "The opposite direction across the compass is north-west."
+      "why": "Multiply both terms by 3: 3y + 6."
     }
   ]
 }
